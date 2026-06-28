@@ -12,7 +12,8 @@
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "framer-motion": "10.12.15",
-    "stripe": "12.12.0"
+    "stripe": "12.12.0",
+    "google-auth-library": "8.10.0"
   },
   "devDependencies": {
     "autoprefixer": "10.4.14",
